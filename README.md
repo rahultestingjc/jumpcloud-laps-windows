@@ -20,7 +20,7 @@
 ## Overview
 
 A **LAPS** (Local Administrator Password Solution) for Windows that uses **JumpCloud device
-custom attributes as the password vault** — a self-hosted replacement for tools like VaultOne.
+custom attributes as the password vault**.
 
 On each run the script ensures a managed local admin account exists, rotates its password to a
 strong random value, and syncs that password to the device's JumpCloud record. If the sync
