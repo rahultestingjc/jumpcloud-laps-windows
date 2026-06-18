@@ -1,0 +1,30 @@
+# ---- Secrets / credentials (never commit) ----
+*.key
+*.pem
+*.env
+.env
+.env.*
+secrets.*
+*apikey*
+*api_key*
+*credentials*
+*password*
+
+# ---- OS noise ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- PowerShell ----
+*.psd1.bak
+PSScriptAnalyzerSettings.psd1
+
+# ---- Local tooling ----
+.claude/

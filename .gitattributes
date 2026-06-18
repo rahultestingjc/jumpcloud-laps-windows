@@ -1,0 +1,8 @@
+# PowerShell scripts use CRLF on Windows.
+*.ps1 text eol=crlf
+
+# Treat screenshots as binary.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
